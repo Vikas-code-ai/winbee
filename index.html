@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WinBee - Electron App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐝 WinBee Electron App</h1>
+            <p class="subtitle">Your Windows Desktop Application</p>
+        </header>
+
+        <main>
+            <div class="card">
+                <h2>Welcome!</h2>
+                <p>This is your Electron application built for Windows.</p>
+                <p>Platform: <span id="platform"></span></p>
+                <p>Node Version: <span id="node-version"></span></p>
+                <p>Electron Version: <span id="electron-version"></span></p>
+            </div>
+
+            <div class="card">
+                <h2>Features</h2>
+                <ul>
+                    <li>Cross-platform desktop application</li>
+                    <li>Built with Electron and Node.js</li>
+                    <li>Packaged as Windows executable</li>
+                    <li>Ready for future Mac and Linux support</li>
+                </ul>
+            </div>
+
+            <div class="actions">
+                <button id="btn-action" class="btn">Click Me!</button>
+                <p id="message"></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>Built with Docker & Electron</p>
+        </footer>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  winbee-builder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: winbee-electron-builder
+    container_name: winbee-build
+    volumes:
+      # Mount output directory to get the built .exe file
+      - ./dist:/output
+    environment:
+      - NODE_ENV=production
